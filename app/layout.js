@@ -1,5 +1,7 @@
 import { Roboto, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import Header from "./components/Header";
+import Footer from "./components/Footer";
 
 const roboto = Roboto({
   variable: "--font-roboto",
@@ -33,12 +35,13 @@ export default function RootLayout({ children }) {
   xl:max-w-7xl
   mx-auto
   sm:px-6
-  lg:px-8
 
   flex-1
 "
         >
+          <Header />
           {children}
+          <Footer />
         </main>
       </body>
     </html>
